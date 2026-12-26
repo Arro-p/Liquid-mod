@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "dev.liquid.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ParticleEngineMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
+

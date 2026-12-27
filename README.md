@@ -1,4 +1,4 @@
-# Liquid 1.0.0
+# Liquid/Waterdrop 1.0.0
 
 A client-side Fabric performance settings mod for Minecraft Java Edition 26.4.1. Liquid is designed to run alongside Sodium. It leaves Sodium's chunk renderer alone.
 
@@ -8,7 +8,7 @@ A client-side Fabric performance settings mod for Minecraft Java Edition 26.4.1.
 2. Download Fabric API for 26.4.1 from https://modrinth.com/mod/fabric-api
 3. Put the Liquid JAR and Fabric API JAR in the instance's `mods` folder.
 4. For Sodium, add the Fabric build listed for 26.4.1 from https://modrinth.com/mod/sodium
-5. Launch the Fabric profile and enter a world. Type `/liquid` in chat to open the settings.
+5. Launch the Fabric profile and enter a world. Click L to open the settings.
 
 Java 25 is required. The Minecraft launcher normally supplies a suitable runtime.
 
